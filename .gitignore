@@ -1,0 +1,14 @@
+node_modules/
+.env
+dist/
+# college files
+*.docx
+*.pptx
+*.pdf
+/image*.png
+exam.md
+Exam_Writing_Section*.md
+Full_Project_Demonstration_Script_Updated.md
+PPT_Presentation_Script_Synced.md
+Project_Workflow_Complete.md
+Zero_Trust_Password_Vault_Plan.html
